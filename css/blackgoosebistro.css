@@ -1,0 +1,39 @@
+body{
+    margin: 100px;
+    background-color: antiquewhite;
+}
+
+img{
+    width: 150px;
+    height: 150px;
+    margin-right: auto;
+    margin-left: auto;
+    display: block;
+    border-color: antiquewhite;
+    border-radius: 100%;
+}
+
+h1{
+    text-align: center;
+    line-height: 1px;
+}
+
+hr{
+    color: cadetblue;
+}
+
+h2{
+    color: chocolate;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+p{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+ul{
+    list-style-type: none;
+    font-style: italic;
+    margin-left: -5%;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}

@@ -1,0 +1,39 @@
+h1{
+    color: brown;
+    font-size: 40px;
+    text-align: center;
+    background-color: bisque;
+    line-height: 80px;
+    text-shadow: 0 0 8px grey;
+}
+
+h1:hover{
+    background-color: aqua;
+    color: black;
+    text-shadow: 0 0 5px white;
+}
+
+p{
+    font-weight: bolder;
+    font-style: italic;
+}
+
+img{
+    width: 248.5px;
+    height: 150px;
+    border-radius: 10px;
+}
+
+a{
+    background-color: brown;
+    margin-right: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    color: bisque;
+    text-decoration: none;
+}
+
+a:hover{
+    background-color: aqua;
+    color: black;
+}

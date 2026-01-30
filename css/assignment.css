@@ -1,0 +1,14 @@
+#main{
+    display: flex;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+ul{
+    margin-left: -5%;
+}
+
+#whitetaxi{
+    height: 140px;
+    width: 200px
+}
+

@@ -1,0 +1,60 @@
+h1{
+    text-align: center;
+    font-size: 40px;
+    text-decoration: underline;
+}
+
+#subheading1{
+    color: brown;
+    font-family: sans-serif;
+}
+
+#paragraph1{
+    font-weight: bold;
+}
+
+.paragraph{
+    font-style: italic;
+}
+
+#membership{
+    background-color: darkkhaki;
+    margin: 60px;
+    padding: 30px;
+    border-radius: 20px;
+    color: azure;
+}
+
+#membership:hover{
+    background-color: cadetblue;
+    color: black;
+}
+
+#vip{
+    display: flex;
+    margin: 30px;
+    gap: 20px;
+}
+
+#vip img{
+    border-radius: 10px;
+}
+
+#main{
+    display: flex;
+}
+
+.service{
+    background-color: cornflowerblue;
+    color: azure;
+    margin-right: 20px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gold;
+}
+
+.service:hover{
+    background-color: black;
+    color: yellow;
+}
